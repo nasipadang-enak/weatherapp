@@ -1,3 +1,4 @@
 tambah cuaca
+  - tambah cuaca pagi
   - tambah cuaca malam
   - tambah cuaca bebas
