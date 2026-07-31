@@ -1,2 +1,3 @@
 - menambahkan button yang keren
 - mengubah tema ketika mengklik button
+- mebambahkan 2 button untuk setiap halaman
